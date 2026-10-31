@@ -1,0 +1,3 @@
+(tests
+ (names pbt_eval)
+ (libraries microcaml alcotest qcheck testUtils))

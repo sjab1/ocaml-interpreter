@@ -1,0 +1,6 @@
+(library
+ (name testUtils)
+ (modules testUtils)
+ (libraries microcaml alcotest)
+ (preprocess
+  (pps ppx_jane ppx_deriving.show ppx_inline_test ppx_assert)))
