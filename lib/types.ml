@@ -62,9 +62,9 @@ type op =
   | And
   [@@deriving show { with_path = false }]
 
-type var = string 
+type var = string
 [@@deriving show { with_path = false }]
-type label = Lab of var 
+type label = Lab of var
 [@@deriving show { with_path = false }]
 
 type exprtype =
@@ -106,9 +106,9 @@ type constraints = (exprtype * exprtype) list
 and mutop_environment = (var * expr * exprtype) list
   [@@deriving show { with_path = false }]
 
-type mutop = 
+type mutop =
   | Seq of mutop * mutop
-  | Def of var * exprtype * expr 
+  | Def of var * exprtype * expr
   | Expr of exprtype * expr
   | NoOp
   [@@deriving show { with_path = false }]
